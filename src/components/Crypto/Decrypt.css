@@ -1,0 +1,193 @@
+.crypto-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .back-button {
+    background: none;
+    border: none;
+    color: #3498db;
+    font-size: 16px;
+    margin-bottom: 20px;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .back-button:hover {
+    text-decoration: underline;
+  }
+  
+  .crypto-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+  }
+  
+  .input-section {
+    margin-bottom: 20px;
+  }
+  
+  .input-section label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #34495e;
+  }
+  
+  textarea, input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+    font-family: inherit;
+  }
+  
+  textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  .file-upload {
+    margin-top: 10px;
+  }
+  
+  .file-upload input[type="file"] {
+    display: none;
+  }
+  
+  .file-upload label {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+  }
+  
+  .file-upload label:hover {
+    background-color: #2980b9;
+  }
+  
+  .action-button {
+    background-color: #2ecc71;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    margin: 20px 0;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .action-button:hover {
+    background-color: #27ae60;
+  }
+  
+  .error-message {
+    color: #e74c3c;
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #fdecea;
+    border-radius: 5px;
+    text-align: center;
+  }
+  
+  .info-message {
+    color: #f39c12;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #fff8e6;
+    border-radius: 5px;
+  }
+  
+  .result-section {
+    margin-top: 30px;
+  }
+  
+  .result-textarea {
+    font-family: monospace;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+  
+  .copy-button {
+    background-color: #9b59b6;
+    color: white;
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .copy-button:hover {
+    background-color: #8e44ad;
+  }
+  /* Thêm vào cuối file */
+.history-section {
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+  }
+  
+  .history-toggle {
+    background-color: #f1c40f;
+    color: #2c3e50;
+    padding: 8px 15px;
+    margin-bottom: 15px;
+  }
+  
+  .history-list {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    max-height: 400px;
+    overflow-y: auto;
+  }
+  
+  .history-list h3 {
+    margin-top: 0;
+    color: #34495e;
+  }
+  
+  .history-item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .history-time {
+    font-size: 0.8em;
+    color: #7f8c8d;
+    width: 150px;
+  }
+  
+  .history-content {
+    flex: 1;
+    padding: 0 15px;
+  }
+  
+  .history-action {
+    background-color: #3498db;
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.8em;
+  }
+  .clear-history {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    margin-top: 10px;
+    font-size: 0.8em;
+  }

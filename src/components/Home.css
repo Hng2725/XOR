@@ -1,0 +1,35 @@
+.home-container {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .mode-selection {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+  }
+  
+  .mode-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .mode-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .mode-card h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+  }
+  
+  .mode-card p {
+    color: #7f8c8d;
+  }
